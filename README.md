@@ -20,7 +20,7 @@ A lightweight Chrome extension that disables JavaScript on the current tab with 
 1. Clone/download this repository
 2. Open `chrome://extensions/`
 3. Enable **Developer mode** (top-right)
-4. Click **Load unpacked** and select the `djs` folder
+4. Click **Load unpacked** and select the folder containing this `manifest.json`
 5. Done! Click the **DJS** icon to use
 
 ## 💡 How It Works
@@ -123,11 +123,11 @@ MIT - Do what you want with it
 ## Installation
 
 ### Development Mode
-1. Clone or download this repository to `/Users/seokkar/Desktop/Genel/djs`
+1. Clone or download this repository
 2. Open Chrome and go to `chrome://extensions/`
 3. Enable **Developer mode** (toggle in top-right)
 4. Click **Load unpacked**
-5. Select the `djs` folder
+5. Select the folder containing this extension
 6. The extension is now installed! 🎉
 
 ### Testing
